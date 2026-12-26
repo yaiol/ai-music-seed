@@ -157,5 +157,17 @@
   "hntSeedResult": "Muat naik benih audio ke Suno (Cover). Ia mengikut harmoni yang didengarinya, bukan nama kord yang anda taip.",
   "tipSeedRowAll": "Keseluruhan kord dalam langkah ini — blok tinggi Chord Player (tiga not pada triad, empat pada seventh). Klik baris nada dalam lajurnya untuk memulakan blok di sana.",
   "tipSeedRowFifth": "Kelima di atas akar — baris BF Chord Player.",
-  "tipSeedRowDegree": "Satu nada kord: 1 = akar, 2, 3, 4 ke atas. Melebihi saiz kord, nada adalah satu oktaf lebih tinggi (C1–C4 Chord Player). Susun beberapa dalam satu lajur untuk kord anda sendiri."
+  "tipSeedRowDegree": "Satu nada kord: 1 = akar, 2, 3, 4 ke atas. Melebihi saiz kord, nada adalah satu oktaf lebih tinggi (C1–C4 Chord Player). Susun beberapa dalam satu lajur untuk kord anda sendiri.",
+  "lblStgBackup": "Tetapan",
+  "msgStgBackupHint": "Menyimpan tetapan dan senarai anda dalam satu fail, untuk disimpan sebagai sandaran atau dipindahkan ke komputer lain.",
+  "btnStgBackupExport": "Eksport…",
+  "btnStgBackupImport": "Import…",
+  "ttlStgBackupAsk": "Import tetapan?",
+  "msgStgBackupAsk": "Tetapan dan senarai semasa anda akan digantikan dengan yang ada dalam fail. Salinan tetapan semasa disimpan dalam folder data apl.",
+  "btnStgBackupCancel": "Batal",
+  "btnStgBackupReplace": "Ganti",
+  "msgStgBackupImported": "Tetapan diimport.",
+  "msgStgBackupOtherApp": "Fail ini dieksport oleh apl lain.",
+  "msgStgBackupBadFile": "Fail ini bukan eksport tetapan yang boleh dibaca. Tiada apa yang diubah.",
+  "msgStgBackupFailed": "Fail tidak dapat ditulis. Tiada apa yang diubah."
 }

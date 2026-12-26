@@ -157,5 +157,17 @@
   "hntSeedResult": "Tải hạt giống âm thanh lên Suno (Cover). Nó tuân theo hòa âm mà nó nghe được, không phải tên hợp âm bạn gõ.",
   "tipSeedRowAll": "Toàn bộ hợp âm trong bước này — khối cao của Chord Player (ba nốt trên một bộ ba, bốn nốt trên một bộ bảy). Nhấp vào một hàng âm trong cột của nó để bắt đầu khối ở đó.",
   "tipSeedRowFifth": "Quãng năm trên nốt gốc — hàng BF của Chord Player.",
-  "tipSeedRowDegree": "Một âm hợp âm: 1 = gốc, 2, 3, 4 đi lên. Vượt quá kích thước hợp âm, âm sẽ cao hơn một quãng tám (C1–C4 của Chord Player). Xếp chồng nhiều âm vào một cột để tạo hợp âm của riêng bạn."
+  "tipSeedRowDegree": "Một âm hợp âm: 1 = gốc, 2, 3, 4 đi lên. Vượt quá kích thước hợp âm, âm sẽ cao hơn một quãng tám (C1–C4 của Chord Player). Xếp chồng nhiều âm vào một cột để tạo hợp âm của riêng bạn.",
+  "lblStgBackup": "Cài đặt",
+  "msgStgBackupHint": "Lưu cài đặt và danh sách của bạn vào một tệp duy nhất, để giữ làm bản sao lưu hoặc chuyển sang máy tính khác.",
+  "btnStgBackupExport": "Xuất…",
+  "btnStgBackupImport": "Nhập…",
+  "ttlStgBackupAsk": "Nhập cài đặt?",
+  "msgStgBackupAsk": "Cài đặt và danh sách hiện tại của bạn sẽ được thay thế bằng dữ liệu trong tệp. Một bản sao của dữ liệu hiện tại sẽ được lưu trong thư mục dữ liệu của ứng dụng.",
+  "btnStgBackupCancel": "Hủy",
+  "btnStgBackupReplace": "Thay thế",
+  "msgStgBackupImported": "Đã nhập cài đặt.",
+  "msgStgBackupOtherApp": "Tệp này đã được xuất bởi một ứng dụng khác.",
+  "msgStgBackupBadFile": "Tệp này không phải là bản xuất cài đặt có thể đọc được. Không có gì thay đổi.",
+  "msgStgBackupFailed": "Không thể ghi tệp. Không có gì thay đổi."
 }

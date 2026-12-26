@@ -157,5 +157,17 @@
   "hntSeedResult": "Nahrajte zvukový seed do Suno (Cover). Řídí se harmonií, kterou slyší, nikoli názvy akordů, které zadáváte.",
   "tipSeedRowAll": "Celý akord v tomto kroku — vysoký blok Chord Playeru (tři noty na trojzvuku, čtyři na septakordu). Klikněte na řádek tónů v jeho sloupci, abyste tam blok spustili.",
   "tipSeedRowFifth": "Kvinta nad základním tónem — řádek BF Chord Playeru.",
-  "tipSeedRowDegree": "Jeden akordový tón: 1 = základní tón, 2, 3, 4 nahoru. Za velikostí akordu je tón o oktávu výše (C1–C4 Chord Player). Skládejte několik do jednoho sloupce pro vlastní akord."
+  "tipSeedRowDegree": "Jeden akordový tón: 1 = základní tón, 2, 3, 4 nahoru. Za velikostí akordu je tón o oktávu výše (C1–C4 Chord Player). Skládejte několik do jednoho sloupce pro vlastní akord.",
+  "lblStgBackup": "Nastavení",
+  "msgStgBackupHint": "Uloží vaše nastavení a seznamy do jednoho souboru pro použití jako záloha nebo přenos do jiného počítače.",
+  "btnStgBackupExport": "Exportovat…",
+  "btnStgBackupImport": "Importovat…",
+  "ttlStgBackupAsk": "Importovat nastavení?",
+  "msgStgBackupAsk": "Vaše aktuální nastavení a seznamy budou nahrazeny těmi v souboru. Kopie aktuálních je uložena ve složce dat aplikace.",
+  "btnStgBackupCancel": "Zrušit",
+  "btnStgBackupReplace": "Nahradit",
+  "msgStgBackupImported": "Nastavení bylo importováno.",
+  "msgStgBackupOtherApp": "Tento soubor byl exportován jinou aplikací.",
+  "msgStgBackupBadFile": "Tento soubor není čitelným exportem nastavení. Nic nebylo změněno.",
+  "msgStgBackupFailed": "Soubor se nepodařilo zapsat. Nic nebylo změněno."
 }

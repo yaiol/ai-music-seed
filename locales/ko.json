@@ -157,5 +157,17 @@
   "hntSeedResult": "오디오 시드를 Suno (커버)에 업로드하세요. 입력한 코드 이름이 아닌, 들리는 하모니를 따릅니다.",
   "tipSeedRowAll": "이 단계의 전체 코드 — Chord Player의 높은 블록 (3화음은 3개 음, 7화음은 4개 음). 해당 열의 음정 행을 클릭하여 블록을 시작합니다.",
   "tipSeedRowFifth": "근음 위의 5도 — Chord Player의 BF 행.",
-  "tipSeedRowDegree": "하나의 코드 톤: 1 = 근음, 2, 3, 4 위로. 코드 크기를 넘어서면 톤은 한 옥타브 위로 올라갑니다 (Chord Player의 C1–C4). 자신만의 코드를 만들려면 한 열에 여러 개를 쌓으세요."
+  "tipSeedRowDegree": "하나의 코드 톤: 1 = 근음, 2, 3, 4 위로. 코드 크기를 넘어서면 톤은 한 옥타브 위로 올라갑니다 (Chord Player의 C1–C4). 자신만의 코드를 만들려면 한 열에 여러 개를 쌓으세요.",
+  "lblStgBackup": "설정",
+  "msgStgBackupHint": "설정과 목록을 하나의 파일로 저장하여 백업용으로 보관하거나 다른 컴퓨터로 옮길 수 있습니다.",
+  "btnStgBackupExport": "내보내기…",
+  "btnStgBackupImport": "가져오기…",
+  "ttlStgBackupAsk": "설정을 가져오시겠습니까?",
+  "msgStgBackupAsk": "현재 설정과 목록이 파일에 있는 항목으로 바뀝니다. 현재 설정의 사본은 앱 데이터 폴더에 보관됩니다.",
+  "btnStgBackupCancel": "취소",
+  "btnStgBackupReplace": "바꾸기",
+  "msgStgBackupImported": "설정을 가져왔습니다.",
+  "msgStgBackupOtherApp": "이 파일은 다른 앱에서 내보낸 파일입니다.",
+  "msgStgBackupBadFile": "이 파일은 읽을 수 있는 설정 내보내기가 아닙니다. 변경된 내용이 없습니다.",
+  "msgStgBackupFailed": "파일을 쓸 수 없습니다. 변경된 내용이 없습니다."
 }

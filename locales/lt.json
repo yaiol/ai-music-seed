@@ -157,5 +157,17 @@
   "hntSeedResult": "Įkelkite garso sėklą į Suno (Cover). Ji seka girdimą harmoniją, o ne jūsų įvestus akordų pavadinimus.",
   "tipSeedRowAll": "Visas akordas šiame žingsnyje — Chord Player aukštas blokas (trys natos triadoje, keturios septimoje). Spustelėkite tonų eilutę jos stulpelyje, kad ten pradėtumėte bloką.",
   "tipSeedRowFifth": "Kvinta virš pagrindinio tono — Chord Player BF eilutė.",
-  "tipSeedRowDegree": "Vienas akordo tonas: 1 = pagrindinis tonas, 2, 3, 4 aukštyn. Viršijus akordo dydį, tonas yra oktava aukščiau (Chord Player C1–C4). Sudėkite kelis į vieną stulpelį savo akordui."
+  "tipSeedRowDegree": "Vienas akordo tonas: 1 = pagrindinis tonas, 2, 3, 4 aukštyn. Viršijus akordo dydį, tonas yra oktava aukščiau (Chord Player C1–C4). Sudėkite kelis į vieną stulpelį savo akordui.",
+  "lblStgBackup": "Nustatymai",
+  "msgStgBackupHint": "Išsaugo jūsų nustatymus ir sąrašus viename faile, kad galėtumėte turėti atsarginę kopiją arba perkelti į kitą kompiuterį.",
+  "btnStgBackupExport": "Eksportuoti…",
+  "btnStgBackupImport": "Importuoti…",
+  "ttlStgBackupAsk": "Importuoti nustatymus?",
+  "msgStgBackupAsk": "Dabartiniai jūsų nustatymai ir sąrašai bus pakeisti esančiais faile. Dabartinių kopija saugoma programėlės duomenų aplanke.",
+  "btnStgBackupCancel": "Atšaukti",
+  "btnStgBackupReplace": "Pakeisti",
+  "msgStgBackupImported": "Nustatymai importuoti.",
+  "msgStgBackupOtherApp": "Šį failą eksportavo kita programa.",
+  "msgStgBackupBadFile": "Šis failas nėra skaitomas nustatymų eksportas. Niekas nebuvo pakeista.",
+  "msgStgBackupFailed": "Nepavyko įrašyti failo. Niekas nebuvo pakeista."
 }

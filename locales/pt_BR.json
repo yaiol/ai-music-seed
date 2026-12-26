@@ -157,5 +157,17 @@
   "hntSeedResult": "Envie a semente de áudio para o Suno (Cover). Ele segue a harmonia que ouve, não os nomes de acordes que você digita.",
   "tipSeedRowAll": "O acorde completo nesta etapa — o bloco alto do Chord Player (três notas em uma tríade, quatro em uma sétima). Clique em uma linha de tons em sua coluna para iniciar o bloco ali.",
   "tipSeedRowFifth": "A quinta acima da tônica — a linha BF do Chord Player.",
-  "tipSeedRowDegree": "Um tom de acorde: 1 = tônica, 2, 3, 4 ascendente. Além do tamanho do acorde, o tom sobe uma oitava (C1–C4 do Chord Player). Empilhe vários em uma coluna para criar seu próprio acorde."
+  "tipSeedRowDegree": "Um tom de acorde: 1 = tônica, 2, 3, 4 ascendente. Além do tamanho do acorde, o tom sobe uma oitava (C1–C4 do Chord Player). Empilhe vários em uma coluna para criar seu próprio acorde.",
+  "lblStgBackup": "Configurações",
+  "msgStgBackupHint": "Salva suas configurações e listas em um único arquivo, para guardar como backup ou mover para outro computador.",
+  "btnStgBackupExport": "Exportar…",
+  "btnStgBackupImport": "Importar…",
+  "ttlStgBackupAsk": "Importar configurações?",
+  "msgStgBackupAsk": "Suas configurações e listas atuais serão substituídas pelas do arquivo. Uma cópia das atuais será mantida na pasta de dados do aplicativo.",
+  "btnStgBackupCancel": "Cancelar",
+  "btnStgBackupReplace": "Substituir",
+  "msgStgBackupImported": "Configurações importadas.",
+  "msgStgBackupOtherApp": "Este arquivo foi exportado por outro aplicativo.",
+  "msgStgBackupBadFile": "Este arquivo não é uma exportação de configurações válida. Nada foi alterado.",
+  "msgStgBackupFailed": "Não foi possível gravar o arquivo. Nada foi alterado."
 }

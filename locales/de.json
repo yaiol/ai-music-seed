@@ -157,5 +157,17 @@
   "hntSeedResult": "Laden Sie den Audio-Seed zu Suno (Cover) hoch. Es folgt der Harmonie, die es hört, nicht den Akkordnamen, die Sie eingeben.",
   "tipSeedRowAll": "Der ganze Akkord in diesem Schritt — der hohe Block des Chord Player (drei Noten bei einem Dreiklang, vier bei einem Septakkord). Klicken Sie auf eine Tonreihe in ihrer Spalte, um den Block dort zu starten.",
   "tipSeedRowFifth": "Die Quinte über dem Grundton — die BF-Reihe des Chord Player.",
-  "tipSeedRowDegree": "Ein Akkordton: 1 = Grundton, 2, 3, 4 aufwärts. Über die Akkordgröße hinaus ist der Ton eine Oktave höher (Chord Player C1–C4). Stapeln Sie mehrere in einer Spalte für einen eigenen Akkord."
+  "tipSeedRowDegree": "Ein Akkordton: 1 = Grundton, 2, 3, 4 aufwärts. Über die Akkordgröße hinaus ist der Ton eine Oktave höher (Chord Player C1–C4). Stapeln Sie mehrere in einer Spalte für einen eigenen Akkord.",
+  "lblStgBackup": "Einstellungen",
+  "msgStgBackupHint": "Speichert Ihre Einstellungen und Listen in einer Datei, um sie als Backup zu behalten oder auf einen anderen Computer zu übertragen.",
+  "btnStgBackupExport": "Exportieren…",
+  "btnStgBackupImport": "Importieren…",
+  "ttlStgBackupAsk": "Einstellungen importieren?",
+  "msgStgBackupAsk": "Deine aktuellen Einstellungen und Listen werden durch die aus der Datei ersetzt. Eine Kopie der aktuellen wird im Datenordner der App gespeichert.",
+  "btnStgBackupCancel": "Abbrechen",
+  "btnStgBackupReplace": "Ersetzen",
+  "msgStgBackupImported": "Einstellungen importiert.",
+  "msgStgBackupOtherApp": "Diese Datei wurde von einer anderen App exportiert.",
+  "msgStgBackupBadFile": "Diese Datei ist kein lesbarer Einstellungsexport. Es wurde nichts geändert.",
+  "msgStgBackupFailed": "Die Datei konnte nicht geschrieben werden. Es wurde nichts geändert."
 }

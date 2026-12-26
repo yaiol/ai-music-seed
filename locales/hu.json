@@ -157,5 +157,17 @@
   "hntSeedResult": "Töltsd fel az audio seedet a Suno-ra (Cover). A hallott harmóniát követi, nem az általad beírt akkordneveket.",
   "tipSeedRowAll": "Az egész akkord ebben a lépésben — a Chord Player magas blokkja (három hang egy hármashangzatban, négy egy szeptimben). Kattintson egy hangsorra az oszlopában a blokk indításához.",
   "tipSeedRowFifth": "Az alaphang feletti kvint — a Chord Player BF sora.",
-  "tipSeedRowDegree": "Egy akkordhang: 1 = alaphang, 2, 3, 4 felfelé. Az akkord méretén túl a hang egy oktávval feljebb van (Chord Player C1–C4). Halmozzon fel többet egy oszlopba a saját akkordjához."
+  "tipSeedRowDegree": "Egy akkordhang: 1 = alaphang, 2, 3, 4 felfelé. Az akkord méretén túl a hang egy oktávval feljebb van (Chord Player C1–C4). Halmozzon fel többet egy oszlopba a saját akkordjához.",
+  "lblStgBackup": "Beállítások",
+  "msgStgBackupHint": "Egyetlen fájlba menti a beállításokat és listákat biztonsági mentésként, vagy egy másik számítógépre való átvitelhez.",
+  "btnStgBackupExport": "Exportálás…",
+  "btnStgBackupImport": "Importálás…",
+  "ttlStgBackupAsk": "Beállítások importálása?",
+  "msgStgBackupAsk": "A jelenlegi beállításait és listáit a fájlban lévők váltják fel. A jelenlegiek egy másolata az alkalmazás adatmappájában marad.",
+  "btnStgBackupCancel": "Mégse",
+  "btnStgBackupReplace": "Csere",
+  "msgStgBackupImported": "Beállítások importálva.",
+  "msgStgBackupOtherApp": "Ezt a fájlt egy másik alkalmazás exportálta.",
+  "msgStgBackupBadFile": "Ez a fájl nem egy olvasható beállítás-export. Semmi sem változott.",
+  "msgStgBackupFailed": "A fájl írása sikertelen. Semmi sem változott."
 }

@@ -157,5 +157,17 @@
   "hntSeedResult": "Pakia mbegu ya sauti kwa Suno (Cover). Inafuata upatanifu inayosikia, si majina ya akodi unayoandika.",
   "tipSeedRowAll": "Akorodi nzima katika hatua hii — kizuizi kirefu cha Chord Player (noti tatu kwenye triad, nne kwenye saba). Bofya safu ya toni kwenye safu yake ili kuanza kizuizi hapo.",
   "tipSeedRowFifth": "Ya tano juu ya mzizi — safu ya BF ya Chord Player.",
-  "tipSeedRowDegree": "Sauti moja ya kodi: 1 = mzizi, 2, 3, 4 kwenda juu. Zaidi ya ukubwa wa kodi, sauti huwa oktava moja juu (C1–C4 ya Chord Player). Weka kadhaa kwenye safu moja kwa kodi yako mwenyewe."
+  "tipSeedRowDegree": "Sauti moja ya kodi: 1 = mzizi, 2, 3, 4 kwenda juu. Zaidi ya ukubwa wa kodi, sauti huwa oktava moja juu (C1–C4 ya Chord Player). Weka kadhaa kwenye safu moja kwa kodi yako mwenyewe.",
+  "lblStgBackup": "Mipangilio",
+  "msgStgBackupHint": "Huhifadhi mipangilio na orodha zako katika faili moja, ili kuweka kama nakala rudufu au kuhamisha kwenye kompyuta nyingine.",
+  "btnStgBackupExport": "Hamisha nje…",
+  "btnStgBackupImport": "Leta ndani…",
+  "ttlStgBackupAsk": "Leta mipangilio?",
+  "msgStgBackupAsk": "Mipangilio na orodha zako za sasa zitabadilishwa na zile zilizomo kwenye faili. Nakala ya za sasa imehifadhiwa kwenye folda ya data ya programu.",
+  "btnStgBackupCancel": "Ghairi",
+  "btnStgBackupReplace": "Badilisha",
+  "msgStgBackupImported": "Mipangilio imeletwa ndani.",
+  "msgStgBackupOtherApp": "Faili hii imesafirishwa nje na programu nyingine.",
+  "msgStgBackupBadFile": "Faili hii sio usafirishaji wa mipangilio inayoweza kusomwa. Hakuna kilichobadilishwa.",
+  "msgStgBackupFailed": "Imeshindwa kuandika faili. Hakuna kilichobadilishwa."
 }

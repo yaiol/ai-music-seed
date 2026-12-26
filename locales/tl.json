@@ -157,5 +157,17 @@
   "hntSeedResult": "I-upload ang audio seed sa Suno (Cover). Sinusunod nito ang harmoni na naririnig nito, hindi ang mga pangalan ng chord na iyong tina-type.",
   "tipSeedRowAll": "Ang buong chord sa hakbang na ito — ang mataas na block ng Chord Player (tatlong nota sa isang triad, apat sa isang seventh). Mag-click sa isang hilera ng tono sa column nito upang simulan ang block doon.",
   "tipSeedRowFifth": "Ang ikalima sa itaas ng ugat — ang hilera ng BF ng Chord Player.",
-  "tipSeedRowDegree": "Isang tono ng chord: 1 = ugat, 2, 3, 4 pataas. Lampas sa laki ng chord, ang tono ay isang oktaba pataas (C1–C4 ng Chord Player). Magpatong ng ilan sa isang column para sa sarili mong chord."
+  "tipSeedRowDegree": "Isang tono ng chord: 1 = ugat, 2, 3, 4 pataas. Lampas sa laki ng chord, ang tono ay isang oktaba pataas (C1–C4 ng Chord Player). Magpatong ng ilan sa isang column para sa sarili mong chord.",
+  "lblStgBackup": "Mga Setting",
+  "msgStgBackupHint": "I-save ang iyong mga setting at listahan sa isang file, para panatilihin bilang backup o ilipat sa ibang computer.",
+  "btnStgBackupExport": "I-export…",
+  "btnStgBackupImport": "I-import…",
+  "ttlStgBackupAsk": "I-import ang mga setting?",
+  "msgStgBackupAsk": "Ang iyong kasalukuyang mga setting at listahan ay papalitan ng mga nasa file. Ang kopya ng mga kasalukuyan ay itatago sa folder ng data ng app.",
+  "btnStgBackupCancel": "Kanselahin",
+  "btnStgBackupReplace": "Palitan",
+  "msgStgBackupImported": "Na-import na ang mga setting.",
+  "msgStgBackupOtherApp": "Ang file na ito ay na-export ng ibang app.",
+  "msgStgBackupBadFile": "Ang file na ito ay hindi nababasang export ng mga setting. Walang binago.",
+  "msgStgBackupFailed": "Hindi ma-isulat ang file. Walang binago."
 }

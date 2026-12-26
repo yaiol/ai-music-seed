@@ -157,5 +157,17 @@
   "hntSeedResult": "オーディオシードをSuno (カバー) にアップロードします。入力したコード名ではなく、聞こえるハーモニーに従います。",
   "tipSeedRowAll": "このステップの全コード — Chord Player のトールブロック（三和音では3音、七和音では4音）。その列の音列をクリックして、そこでブロックを開始します。",
   "tipSeedRowFifth": "ルート音の5度上 — Chord Player のBF行。",
-  "tipSeedRowDegree": "1つのコードトーン：1 = ルート、2、3、4 上向き。コードのサイズを超えると、音は1オクターブ上になります（Chord PlayerのC1–C4）。複数のトーンを1つの列に重ねて、独自のコードを作成します。"
+  "tipSeedRowDegree": "1つのコードトーン：1 = ルート、2、3、4 上向き。コードのサイズを超えると、音は1オクターブ上になります（Chord PlayerのC1–C4）。複数のトーンを1つの列に重ねて、独自のコードを作成します。",
+  "lblStgBackup": "設定",
+  "msgStgBackupHint": "設定とリストを1つのファイルに保存し、バックアップとして保管したり別のパソコンに移行したりできます。",
+  "btnStgBackupExport": "エクスポート…",
+  "btnStgBackupImport": "インポート…",
+  "ttlStgBackupAsk": "設定をインポートしますか？",
+  "msgStgBackupAsk": "現在の設定とリストはファイル内のものに置き換えられます。現在の設定のコピーはアプリのデータフォルダに保存されます。",
+  "btnStgBackupCancel": "キャンセル",
+  "btnStgBackupReplace": "置き換え",
+  "msgStgBackupImported": "設定をインポートしました。",
+  "msgStgBackupOtherApp": "このファイルは別のアプリによってエクスポートされました。",
+  "msgStgBackupBadFile": "このファイルは読み込み可能な設定のエクスポートではありません。何も変更されませんでした。",
+  "msgStgBackupFailed": "ファイルを書き込めませんでした。何も変更されませんでした。"
 }

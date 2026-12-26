@@ -157,5 +157,17 @@
   "hntSeedResult": "Učitajte audio sjeme u Suno (Cover). Slijedi harmoniju koju čuje, a ne nazive akorda koje upisujete.",
   "tipSeedRowAll": "Cijeli akord u ovom koraku — visoki blok Chord Playera (tri note na trozvuku, četiri na septakordu). Kliknite na red tonova u njegovom stupcu da biste tamo pokrenuli blok.",
   "tipSeedRowFifth": "Kvinta iznad osnovnog tona — BF red Chord Playera.",
-  "tipSeedRowDegree": "Jedan akordni ton: 1 = temeljni ton, 2, 3, 4 prema gore. Izvan veličine akorda, ton je oktavu više (Chord Player C1–C4). Složite nekoliko u jedan stupac za vlastiti akord."
+  "tipSeedRowDegree": "Jedan akordni ton: 1 = temeljni ton, 2, 3, 4 prema gore. Izvan veličine akorda, ton je oktavu više (Chord Player C1–C4). Složite nekoliko u jedan stupac za vlastiti akord.",
+  "lblStgBackup": "Postavke",
+  "msgStgBackupHint": "Sprema vaše postavke i liste u jednu datoteku, kako biste je zadržali kao sigurnosnu kopiju ili prenijeli na drugo računalo.",
+  "btnStgBackupExport": "Izvezi…",
+  "btnStgBackupImport": "Uvezi…",
+  "ttlStgBackupAsk": "Uvesti postavke?",
+  "msgStgBackupAsk": "Vaše trenutne postavke i liste bit će zamijenjene onima u datoteci. Kopija trenutnih pohranjena je u mapu s podacima aplikacije.",
+  "btnStgBackupCancel": "Odustani",
+  "btnStgBackupReplace": "Zamijeni",
+  "msgStgBackupImported": "Postavke uvezene.",
+  "msgStgBackupOtherApp": "Ovu je datoteku izvezla druga aplikacija.",
+  "msgStgBackupBadFile": "Ova datoteka nije čitljiv izvoz postavki. Ništa nije promijenjeno.",
+  "msgStgBackupFailed": "Nije moguće zapisati datoteku. Ništa nije promijenjeno."
 }

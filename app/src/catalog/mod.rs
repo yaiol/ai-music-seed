@@ -20,6 +20,7 @@ pub mod news;
 mod dlg_news;
 mod news_loader;
 mod markdown_renderer;
+mod stg_backup;
 mod stg_view;
 mod text;
 
@@ -28,6 +29,7 @@ pub use header::UisAppHeader;
 pub use icons::UisIcoGithub;
 pub use news_loader::{UisBtnNews, UisBtnUpdate, UisNewsLoader};
 pub use stg_view::UisStgView;
+pub use stg_backup::{UisBackupError, UisStgBackup, file_name, pack, unpack};
 pub use text::use_lbl_short_set;
 pub use cbo_filter::{UisCboCategory, UisCboFilter};
 pub use cbo_standard::UisComboItem;

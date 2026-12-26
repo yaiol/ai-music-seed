@@ -157,5 +157,17 @@
   "hntSeedResult": "Lataa äänisiemen Sunoon (Cover). Se seuraa kuulemaansa harmoniaa, ei kirjoittamiasi sointunimiä.",
   "tipSeedRowAll": "Koko sointu tässä vaiheessa — Chord Playerin korkea lohko (kolme nuottia kolmisoinnussa, neljä septimisoinnussa). Napsauta sävelriviä sen sarakkeessa aloittaaksesi lohkon sieltä.",
   "tipSeedRowFifth": "Kvintti perussävelen yläpuolella — Chord Playerin BF-rivi.",
-  "tipSeedRowDegree": "Yksi sointusävel: 1 = perussävel, 2, 3, 4 ylöspäin. Sointun koon ylittyessä sävel on oktaavia ylempänä (Chord Playerin C1–C4). Pinoamalla useita yhteen sarakkeeseen voit luoda oman sointusi."
+  "tipSeedRowDegree": "Yksi sointusävel: 1 = perussävel, 2, 3, 4 ylöspäin. Sointun koon ylittyessä sävel on oktaavia ylempänä (Chord Playerin C1–C4). Pinoamalla useita yhteen sarakkeeseen voit luoda oman sointusi.",
+  "lblStgBackup": "Asetukset",
+  "msgStgBackupHint": "Tallentaa asetukset ja luettelot yhteen tiedostoon varmuuskopioksi tai toiselle tietokoneelle siirrettäväksi.",
+  "btnStgBackupExport": "Vie…",
+  "btnStgBackupImport": "Tuo…",
+  "ttlStgBackupAsk": "Tuodaanko asetukset?",
+  "msgStgBackupAsk": "Nykyiset asetuksesi ja luettelosi korvataan tiedoston tiedoilla. Kopio nykyisistä säilytetään sovelluksen datakansiossa.",
+  "btnStgBackupCancel": "Peruuta",
+  "btnStgBackupReplace": "Korvaa",
+  "msgStgBackupImported": "Asetukset tuotu.",
+  "msgStgBackupOtherApp": "Tämän tiedoston on vienyt toinen sovellus.",
+  "msgStgBackupBadFile": "Tämä tiedosto ei ole luettavissa oleva asetusten vientitiedosto. Mitään ei muutettu.",
+  "msgStgBackupFailed": "Tiedostoon kirjoittaminen epäonnistui. Mitään ei muutettu."
 }

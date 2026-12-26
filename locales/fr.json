@@ -157,5 +157,17 @@
   "hntSeedResult": "Téléchargez la graine audio sur Suno (Cover). Il suit l'harmonie qu'il entend, pas les noms d'accords que vous tapez.",
   "tipSeedRowAll": "L'accord entier à cette étape — le bloc haut du Chord Player (trois notes sur une triade, quatre sur une septième). Cliquez sur une rangée de tons dans sa colonne pour y démarrer le bloc.",
   "tipSeedRowFifth": "La quinte au-dessus de la fondamentale — la rangée BF du Chord Player.",
-  "tipSeedRowDegree": "Un ton d'accord : 1 = fondamentale, 2, 3, 4 ascendant. Au-delà de la taille de l'accord, le ton monte d'une octave (C1–C4 du Chord Player). Empilez-en plusieurs dans une colonne pour créer votre propre accord."
+  "tipSeedRowDegree": "Un ton d'accord : 1 = fondamentale, 2, 3, 4 ascendant. Au-delà de la taille de l'accord, le ton monte d'une octave (C1–C4 du Chord Player). Empilez-en plusieurs dans une colonne pour créer votre propre accord.",
+  "lblStgBackup": "Paramètres",
+  "msgStgBackupHint": "Enregistre vos paramètres et listes dans un seul fichier, à conserver en sauvegarde ou à transférer sur un autre ordinateur.",
+  "btnStgBackupExport": "Exporter…",
+  "btnStgBackupImport": "Importer…",
+  "ttlStgBackupAsk": "Importer les paramètres ?",
+  "msgStgBackupAsk": "Vos paramètres et listes actuels seront remplacés par ceux du fichier. Une copie des paramètres actuels est conservée dans le dossier de données de l'application.",
+  "btnStgBackupCancel": "Annuler",
+  "btnStgBackupReplace": "Remplacer",
+  "msgStgBackupImported": "Paramètres importés.",
+  "msgStgBackupOtherApp": "Ce fichier a été exporté par une autre application.",
+  "msgStgBackupBadFile": "Ce fichier n'est pas un export de paramètres lisible. Rien n'a été modifié.",
+  "msgStgBackupFailed": "Impossible d'écrire le fichier. Rien n'a été modifié."
 }

@@ -157,5 +157,17 @@
   "hntSeedResult": "Upload de audio-seed naar Suno (Cover). Het volgt de harmonie die het hoort, niet de akkoordnamen die je typt.",
   "tipSeedRowAll": "Het hele akkoord in deze stap — de hoge blok van de Chord Player (drie noten op een drieklank, vier op een septiem). Klik op een toonrij in de kolom om de blok daar te starten.",
   "tipSeedRowFifth": "De kwint boven de grondtoon — de BF-rij van de Chord Player.",
-  "tipSeedRowDegree": "Eén akkoordtoon: 1 = grondtoon, 2, 3, 4 omhoog. Voorbij de akkoordgrootte is de toon een octaaf hoger (Chord Player C1–C4). Stapel er meerdere in één kolom voor een eigen akkoord."
+  "tipSeedRowDegree": "Eén akkoordtoon: 1 = grondtoon, 2, 3, 4 omhoog. Voorbij de akkoordgrootte is de toon een octaaf hoger (Chord Player C1–C4). Stapel er meerdere in één kolom voor een eigen akkoord.",
+  "lblStgBackup": "Instellingen",
+  "msgStgBackupHint": "Slaat je instellingen en lijsten op in één bestand, om te bewaren als reservekopie of om naar een andere computer te verplaatsen.",
+  "btnStgBackupExport": "Exporteren…",
+  "btnStgBackupImport": "Importeren…",
+  "ttlStgBackupAsk": "Instellingen importeren?",
+  "msgStgBackupAsk": "Je huidige instellingen en lijsten worden vervangen door die in het bestand. Een kopie van de huidige wordt bewaard in de datamap van de app.",
+  "btnStgBackupCancel": "Annuleren",
+  "btnStgBackupReplace": "Vervangen",
+  "msgStgBackupImported": "Instellingen geïmporteerd.",
+  "msgStgBackupOtherApp": "Dit bestand is geëxporteerd door een andere app.",
+  "msgStgBackupBadFile": "Dit bestand is geen leesbare instellingsexport. Er is niets gewijzigd.",
+  "msgStgBackupFailed": "Kan het bestand niet wegschrijven. Er is niets gewijzigd."
 }

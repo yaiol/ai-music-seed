@@ -157,5 +157,17 @@
   "hntSeedResult": "Po irugbin ohun si Suno (Ideri). O tẹle isokan ti o gbọ, kii ṣe awọn orukọ akọọlẹ ti o tẹ.",
   "tipSeedRowAll": "Gbogbo kọọdu ni igbesẹ yii — bulọọki giga ti Chord Player (awọn akọsilẹ mẹta lori triad, mẹrin lori keje). Tẹ laini ohun orin kan ninu ọwọn rẹ lati bẹrẹ bulọọki naa nibẹ.",
   "tipSeedRowFifth": "Karun loke gbongbo — laini BF ti Chord Player.",
-  "tipSeedRowDegree": "Ohùn kọ́ọ̀dù kan: 1 = gbòǹgbò, 2, 3, 4 sókè. Lẹ́yìn ìwọ̀n kọ́ọ̀dù, ohùn náà jẹ́ okita kan sókè (C1–C4 ti Chord Player). Kó ọ̀pọ̀lọpọ̀ jọ sínú òpó kan fún kọ́ọ̀dù tirẹ̀."
+  "tipSeedRowDegree": "Ohùn kọ́ọ̀dù kan: 1 = gbòǹgbò, 2, 3, 4 sókè. Lẹ́yìn ìwọ̀n kọ́ọ̀dù, ohùn náà jẹ́ okita kan sókè (C1–C4 ti Chord Player). Kó ọ̀pọ̀lọpọ̀ jọ sínú òpó kan fún kọ́ọ̀dù tirẹ̀.",
+  "lblStgBackup": "Eto",
+  "msgStgBackupHint": "Ṣe afipamọ awọn eto ati awọn atതും rẹ sinu faili kan, lati tọju bi àfikún ipamọ tabi gbe lọ si kọmputa miiran.",
+  "btnStgBackupExport": "Gbejade…",
+  "btnStgBackupImport": "Gbe wọle…",
+  "ttlStgBackupAsk": "Ṣe o fẹ gbe awọn eto wọle?",
+  "msgStgBackupAsk": "Awọn eto ati awọn atҷ awoṣe rẹ lọwọlọwọ yoo rọpo pẹlu awọn ti o wa ninu faili naa. A yoo tọju awọti ti awọn ti isisiyi sinu folda data app naa.",
+  "btnStgBackupCancel": "Fagile",
+  "btnStgBackupReplace": "Rọpo",
+  "msgStgBackupImported": "A ti gbe awọn eto wọle.",
+  "msgStgBackupOtherApp": "Ohun elo miiran lo gbe faili yii jade.",
+  "msgStgBackupBadFile": "Faili yii kii ṣe gbigbe eto jade ti o le ka. A ko yipada nkan kan.",
+  "msgStgBackupFailed": "Ko le kọ faili naa. A ko yipada nkan kan."
 }

@@ -157,5 +157,17 @@
   "hntSeedResult": "Unggah seed audio ke Suno (Cover). Ini mengikuti harmoni yang didengarnya, bukan nama akor yang Anda ketik.",
   "tipSeedRowAll": "Seluruh akor dalam langkah ini — blok tinggi Chord Player (tiga nada pada triad, empat pada seventh). Klik baris nada di kolomnya untuk memulai blok di sana.",
   "tipSeedRowFifth": "Nada kelima di atas root — baris BF Chord Player.",
-  "tipSeedRowDegree": "Satu nada akor: 1 = root, 2, 3, 4 ke atas. Melewati ukuran akor, nada akan satu oktaf lebih tinggi (C1–C4 Chord Player). Tumpuk beberapa di satu kolom untuk akor Anda sendiri."
+  "tipSeedRowDegree": "Satu nada akor: 1 = root, 2, 3, 4 ke atas. Melewati ukuran akor, nada akan satu oktaf lebih tinggi (C1–C4 Chord Player). Tumpuk beberapa di satu kolom untuk akor Anda sendiri.",
+  "lblStgBackup": "Pengaturan",
+  "msgStgBackupHint": "Menyimpan pengaturan dan daftar Anda dalam satu file, untuk disimpan sebagai cadangan atau dipindah ke komputer lain.",
+  "btnStgBackupExport": "Ekspor…",
+  "btnStgBackupImport": "Impor…",
+  "ttlStgBackupAsk": "Impor pengaturan?",
+  "msgStgBackupAsk": "Pengaturan dan daftar Anda saat ini akan digantikan oleh yang ada di file. Salinan pengaturan saat ini disimpan di folder data aplikasi.",
+  "btnStgBackupCancel": "Batal",
+  "btnStgBackupReplace": "Ganti",
+  "msgStgBackupImported": "Pengaturan berhasil diimpor.",
+  "msgStgBackupOtherApp": "Berkas ini diekspor oleh aplikasi lain.",
+  "msgStgBackupBadFile": "Berkas ini bukan ekspor pengaturan yang dapat dibaca. Tidak ada yang diubah.",
+  "msgStgBackupFailed": "Berkas tidak dapat ditulis. Tidak ada yang diubah."
 }

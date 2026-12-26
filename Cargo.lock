@@ -19,7 +19,7 @@ dependencies = [
 
 [[package]]
 name = "ai-music-seed"
-version = "3.0.1"
+version = "3.0.2"
 dependencies = [
  "ai-music-seed-engine",
  "base64 0.23.1",

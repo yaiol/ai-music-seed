@@ -157,5 +157,17 @@
   "hntSeedResult": "将音频种子上传到 Suno (翻唱)。它遵循听到的和声，而非您输入的和弦名称。",
   "tipSeedRowAll": "此步骤中的整个和弦 — Chord Player 的高块（三和弦有三个音，七和弦有四个音）。单击其列中的音高行以在此处启动该块。",
   "tipSeedRowFifth": "根音上方的五度音 — Chord Player 的 BF 行。",
-  "tipSeedRowDegree": "一个和弦音：1 = 根音，2、3、4 向上。超出和弦大小，音高则高一个八度（和弦播放器 C1–C4）。在同一列中堆叠多个音以创建自己的和弦。"
+  "tipSeedRowDegree": "一个和弦音：1 = 根音，2、3、4 向上。超出和弦大小，音高则高一个八度（和弦播放器 C1–C4）。在同一列中堆叠多个音以创建自己的和弦。",
+  "lblStgBackup": "设置",
+  "msgStgBackupHint": "将你的设置和列表保存到一个文件中，以便用作备份或转移到另一台电脑上。",
+  "btnStgBackupExport": "导出…",
+  "btnStgBackupImport": "导入…",
+  "ttlStgBackupAsk": "导入设置？",
+  "msgStgBackupAsk": "当前的设置和列表将被文件中的内容替换。当前设置的副本将保留在应用的数据文件夹中。",
+  "btnStgBackupCancel": "取消",
+  "btnStgBackupReplace": "替换",
+  "msgStgBackupImported": "设置已导入。",
+  "msgStgBackupOtherApp": "此文件由另一个应用导出。",
+  "msgStgBackupBadFile": "此文件不是可读取的设置导出文件。未做任何更改。",
+  "msgStgBackupFailed": "无法写入文件。未做任何更改。"
 }

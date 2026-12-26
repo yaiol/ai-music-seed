@@ -157,5 +157,17 @@
   "hntSeedResult": "Puja la llavor d'àudio a Suno (Cover). Segueix l'harmonia que escolta, no els noms d'acords que escrius.",
   "tipSeedRowAll": "Tot l'acord en aquest pas — el bloc alt del Chord Player (tres notes en una tríada, quatre en una sèptima). Feu clic a una fila de tons a la seva columna per iniciar el bloc allà.",
   "tipSeedRowFifth": "La quinta per sobre de l'arrel — la fila BF del Chord Player.",
-  "tipSeedRowDegree": "Un to d'acord: 1 = tònica, 2, 3, 4 ascendent. Més enllà de la mida de l'acord, el to és una octava més amunt (C1–C4 del Chord Player). Apileu-ne diversos en una columna per a un acord propi."
+  "tipSeedRowDegree": "Un to d'acord: 1 = tònica, 2, 3, 4 ascendent. Més enllà de la mida de l'acord, el to és una octava més amunt (C1–C4 del Chord Player). Apileu-ne diversos en una columna per a un acord propi.",
+  "lblStgBackup": "Configuració",
+  "msgStgBackupHint": "Desa la configuració i les llistes en un sol fitxer, per desar-la com a còpia de seguretat o moure-la a un altre ordinador.",
+  "btnStgBackupExport": "Exporta…",
+  "btnStgBackupImport": "Importa…",
+  "ttlStgBackupAsk": "Voleu importar la configuració?",
+  "msgStgBackupAsk": "La configuració i les llistes actuals se substituiran per les del fitxer. Se n'ha guardat una còpia a la carpeta de dades de l'aplicació.",
+  "btnStgBackupCancel": "Cancel·la",
+  "btnStgBackupReplace": "Reemplaça",
+  "msgStgBackupImported": "Configuració importada.",
+  "msgStgBackupOtherApp": "Aquest fitxer l'ha exportat una altra aplicació.",
+  "msgStgBackupBadFile": "Aquest fitxer no és una exportació de configuració llegible. No s'ha canviat res.",
+  "msgStgBackupFailed": "No s'ha pogut escriure el fitxer. No s'ha canviat res."
 }

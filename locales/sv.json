@@ -157,5 +157,17 @@
   "hntSeedResult": "Ladda upp ljudfröet till Suno (Cover). Den följer harmonin den hör, inte ackordnamnen du skriver.",
   "tipSeedRowAll": "Hela ackordet i detta steg — Chord Players höga block (tre toner i en triad, fyra i en septima). Klicka på en tonrad i dess kolumn för att starta blocket där.",
   "tipSeedRowFifth": "Kvinten ovanför grundtonen — Chord Players BF-rad.",
-  "tipSeedRowDegree": "En ackordton: 1 = grundton, 2, 3, 4 uppåt. Bortom ackordets storlek är tonen en oktav upp (Chord Player C1–C4). Stapla flera i en kolumn för ett eget ackord."
+  "tipSeedRowDegree": "En ackordton: 1 = grundton, 2, 3, 4 uppåt. Bortom ackordets storlek är tonen en oktav upp (Chord Player C1–C4). Stapla flera i en kolumn för ett eget ackord.",
+  "lblStgBackup": "Inställningar",
+  "msgStgBackupHint": "Sparar dina inställningar och listor i en enda fil, för att behålla som säkerhetskopia eller flytta till en annan dator.",
+  "btnStgBackupExport": "Exportera…",
+  "btnStgBackupImport": "Importera…",
+  "ttlStgBackupAsk": "Importera inställningar?",
+  "msgStgBackupAsk": "Dina aktuella inställningar och listor ersätts av de i filen. En kopia av de nuvarande sparas i appens datamapp.",
+  "btnStgBackupCancel": "Avbryt",
+  "btnStgBackupReplace": "Ersätt",
+  "msgStgBackupImported": "Inställningar importerade.",
+  "msgStgBackupOtherApp": "Den här filen exporterades av en annan app.",
+  "msgStgBackupBadFile": "Den här filen är inte en läsbar inställningsexport. Ingenting ändrades.",
+  "msgStgBackupFailed": "Det gick inte att skriva filen. Ingenting ändrades."
 }

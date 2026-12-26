@@ -157,5 +157,17 @@
   "hntSeedResult": "Prześlij ziarno audio do Suno (Cover). Podąża za harmonią, którą słyszy, a nie nazwami akordów, które wpisujesz.",
   "tipSeedRowAll": "Cały akord w tym kroku — wysoki blok Chord Player (trzy nuty w triadzie, cztery w septymie). Kliknij rząd tonów w jego kolumnie, aby rozpocząć blok tam.",
   "tipSeedRowFifth": "Kwinta powyżej prymy — rząd BF Chord Player.",
-  "tipSeedRowDegree": "Jeden ton akordowy: 1 = pryma, 2, 3, 4 w górę. Poza rozmiarem akordu, ton jest o oktawę wyżej (C1–C4 Chord Player). Ułóż kilka w jednej kolumnie, aby stworzyć własny akord."
+  "tipSeedRowDegree": "Jeden ton akordowy: 1 = pryma, 2, 3, 4 w górę. Poza rozmiarem akordu, ton jest o oktawę wyżej (C1–C4 Chord Player). Ułóż kilka w jednej kolumnie, aby stworzyć własny akord.",
+  "lblStgBackup": "Ustawienia",
+  "msgStgBackupHint": "Zapisuje ustawienia i listy w jednym pliku, do zachowania jako kopia zapasowa lub przeniesienia na inny komputer.",
+  "btnStgBackupExport": "Eksportuj…",
+  "btnStgBackupImport": "Importuj…",
+  "ttlStgBackupAsk": "Zaimportować ustawienia?",
+  "msgStgBackupAsk": "Twoje obecne ustawienia i listy zostaną zastąpione tymi z pliku. Kopia obecnych ustawień zostanie zachowana w folderze danych aplikacji.",
+  "btnStgBackupCancel": "Anuluj",
+  "btnStgBackupReplace": "Zastąp",
+  "msgStgBackupImported": "Zaimportowano ustawienia.",
+  "msgStgBackupOtherApp": "Ten plik został wyeksportowany przez inną aplikację.",
+  "msgStgBackupBadFile": "Ten plik nie jest poprawnym eksportem ustawień. Nic nie zmieniono.",
+  "msgStgBackupFailed": "Nie udało się zapisać pliku. Nic nie zmieniono."
 }

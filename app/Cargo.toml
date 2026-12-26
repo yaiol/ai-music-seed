@@ -1,6 +1,6 @@
 [package]
 name = "ai-music-seed"
-version = "3.0.1"
+version = "3.0.2"
 edition = "2024"
 description = "Turn a chord progression into audio your AI music generator will actually follow."
 

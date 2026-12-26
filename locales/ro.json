@@ -157,5 +157,17 @@
   "hntSeedResult": "Încarcă seed-ul audio pe Suno (Cover). Urmează armonia pe care o aude, nu numele acordurilor pe care le tastezi.",
   "tipSeedRowAll": "Întregul acord în acest pas — blocul înalt al Chord Player (trei note pe o triadă, patru pe o septimă). Faceți clic pe un rând de tonuri în coloana sa pentru a începe blocul acolo.",
   "tipSeedRowFifth": "Cvinta deasupra fundamentalei — rândul BF al Chord Player.",
-  "tipSeedRowDegree": "Un ton de acord: 1 = fundamentală, 2, 3, 4 ascendent. Dincolo de dimensiunea acordului, tonul este o octavă mai sus (C1–C4 Chord Player). Stivuiți mai multe într-o coloană pentru un acord propriu."
+  "tipSeedRowDegree": "Un ton de acord: 1 = fundamentală, 2, 3, 4 ascendent. Dincolo de dimensiunea acordului, tonul este o octavă mai sus (C1–C4 Chord Player). Stivuiți mai multe într-o coloană pentru un acord propriu.",
+  "lblStgBackup": "Setări",
+  "msgStgBackupHint": "Salvează setările și listele într-un singur fișier, pentru a le păstra ca backup sau a le muta pe alt computer.",
+  "btnStgBackupExport": "Exportă…",
+  "btnStgBackupImport": "Importă…",
+  "ttlStgBackupAsk": "Importați setările?",
+  "msgStgBackupAsk": "Setările și listele dvs. actuale vor fi înlocuite cu cele din fișier. O copie a celor actuale este păstrată în dosarul de date al aplicației.",
+  "btnStgBackupCancel": "Anulare",
+  "btnStgBackupReplace": "Înlocuire",
+  "msgStgBackupImported": "Setări importate.",
+  "msgStgBackupOtherApp": "Acest fișier a fost exportat de o altă aplicație.",
+  "msgStgBackupBadFile": "Acest fișier nu este un export de setări citibil. Nimic nu a fost modificat.",
+  "msgStgBackupFailed": "Fișierul nu a putut fi scris. Nimic nu a fost modificat."
 }

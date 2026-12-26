@@ -157,5 +157,17 @@
   "hntSeedResult": "Upload lydfrøet til Suno (Cover). Den følger den harmoni, den hører, ikke de akkordnavne, du skriver.",
   "tipSeedRowAll": "Hele akkorden i dette trin — Chord Players høje blok (tre toner på en treklang, fire på en septim). Klik på en tonerrække i dens kolonne for at starte blokken der.",
   "tipSeedRowFifth": "Kvinten over grundtonen — Chord Players BF-række.",
-  "tipSeedRowDegree": "Én akkordtone: 1 = grundtone, 2, 3, 4 opad. Ud over akkordens størrelse er tonen en oktav op (Chord Player C1–C4). Stabel flere i én kolonne for en egen akkord."
+  "tipSeedRowDegree": "Én akkordtone: 1 = grundtone, 2, 3, 4 opad. Ud over akkordens størrelse er tonen en oktav op (Chord Player C1–C4). Stabel flere i én kolonne for en egen akkord.",
+  "lblStgBackup": "Indstillinger",
+  "msgStgBackupHint": "Gemmer dine indstillinger og lister i én fil, så du kan beholde den som en sikkerhedskopi eller flytte den til en anden computer.",
+  "btnStgBackupExport": "Eksporter…",
+  "btnStgBackupImport": "Importer…",
+  "ttlStgBackupAsk": "Vil du importere indstillinger?",
+  "msgStgBackupAsk": "Dine nuværende indstillinger og lister erstattes af dem i filen. En kopi af de nuværende gemmes i appens datamappe.",
+  "btnStgBackupCancel": "Annuller",
+  "btnStgBackupReplace": "Erstat",
+  "msgStgBackupImported": "Indstillinger importeret.",
+  "msgStgBackupOtherApp": "Denne fil blev eksporteret af en anden app.",
+  "msgStgBackupBadFile": "Denne fil er ikke et indstillingsexport, der kan læses. Intet blev ændret.",
+  "msgStgBackupFailed": "Filen kunne ikke skrives. Intet blev ændret."
 }
